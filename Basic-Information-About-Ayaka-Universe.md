@@ -1,4 +1,4 @@
-- AyakaUniverse 是 **纯 IPv6** 网络
+- Ayaka Universe 是 **纯 IPv6** 网络
 - 使用的 IPv6 地址段: `ae10::/16`
 - 内部域名 TLD: `.ayaka`
 - ASN 段: `4210100000 - 4210101999`
