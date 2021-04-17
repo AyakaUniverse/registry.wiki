@@ -2,7 +2,7 @@
 ## AyakaUniverse 是什么？ (中二)
 > 在混乱的互联网中的小世界       
 
-AyakaUniverse 是建立在赛博网络空间之上的，以网络中的各种设备作为实体而存在的宇宙。参与者可以在这里获得属于自己的星系编号(AyakaUniverse Hyper System Number, ASN) 以及与星系编号相关联的地址块 (AyakaUniverse Internet Protocol Version 6 Block, IPv6 Block). 星系之间通过超时空传送门 (Peering) 连结在一起，构成整个 AyakaUniverse 宇宙。 
+AyakaUniverse 是建立在赛博网络空间之上的，以网络中的各种设备作为实体而存在的宇宙。参与者可以在这里获得属于自己的星系编号 (AyakaUniverse Hyper System Number, ASN) 以及与星系编号相关联的地址块 (AyakaUniverse Internet Protocol Version 6 Block, IPv6 Block). 星系之间通过超时空传送门 (Peering) 连结在一起，构成整个 AyakaUniverse 宇宙。 
 
 ## AyakaUniverse 是什么？ (一本正经)
 
