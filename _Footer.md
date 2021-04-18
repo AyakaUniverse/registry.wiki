@@ -1,0 +1,1 @@
+[较佳实践](https://github.com/AyakaUniverse/registry/wiki/%E4%BD%BF%E7%94%A8-Wireguard---Bird2-%E6%8E%A5%E5%85%A5-Ayaka-Universe-%E7%9A%84-%E8%BE%83%E4%BD%B3%E5%AE%9E%E8%B7%B5)
